@@ -15,5 +15,8 @@
 <body>
     <p style="font-size:30px; color:#fff;">CHECK THIS:</p>
     <iframe data-testid="embed-iframe" style="border-radius:12px; width:600px;" src="https://open.spotify.com/embed/track/2vCHDrXVN0k1GPTjSIZ69E?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-</body>
+        <br>
+                <p style="font-size:24px; color:#fff;">Mira las flores:</p>
+        <img src="{{ asset('images/a.webp') }}" alt="Flores" style="width: 150px; height: auto;">
+    </body>
 </html>
